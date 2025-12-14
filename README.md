@@ -76,4 +76,4 @@ This project demonstrates:
 ## 📬 Author
 
 Built by **[Osama Reda]**  
-AI Automation & Backend Developer  
+
